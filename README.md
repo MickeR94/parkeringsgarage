@@ -24,6 +24,6 @@ Jag har bytt ut de anonyma `<div>`-taggarna mot semantiska element: `<header>`, 
 - Bil-emojin är gömd för skärmläsare med `aria-hidden="true"`, så att den inte läses upp i onödan.
 
 ## Resultat
-Sidan når 100 poäng i både Accessibility och SEO i Lighthouse (Desktop).
+Sidan når 100 poäng i både Accessibility och SEO i Lighthouse (Desktop) i enlgighet med uppgiftens krav.
 
 ![Lighthouse-resultat med 100 poäng i Accessibility och SEO](lighthouse-results.png)
